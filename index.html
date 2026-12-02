@@ -17,7 +17,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .logo{font-weight:800;font-size:20px;letter-spacing:-.02em}
 button{font:inherit;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.cartbtn{background:var(--blue);color:var(--onblue);border:0;padding:9px 14px;font-weight:600;border-radius:4px}
+.cartbtn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:var(--onblue);border:0;padding:9px 14px;font-weight:600;border-radius:4px}
 .hero{padding:36px 16px 24px;max-width:960px;margin:auto}
 .hero h1{font-size:clamp(34px,8vw,64px);line-height:1;letter-spacing:-.03em;font-weight:800;margin:0 0 14px;max-width:14ch}
 .hero p{color:var(--mute);max-width:52ch;margin:0 0 18px}
@@ -62,7 +62,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 32px}
 <body>
 <header>
   <div><div class="logo">Aménage Déco</div><div class="loc">Béjaïa, Algérie</div></div>
-  <div class="hd"><button class="cartbtn" id="open" aria-label="Ouvrir le panier">Panier (<span id="count">0</span>)</button></div>
+  <div class="hd"><button class="cartbtn" id="open" aria-label="Ouvrir le panier"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2l2-8H6.2"/><circle cx="9.5" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg>Panier (<span id="count">0</span>)</button></div>
 </header>
 
 <section class="hero">
