@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lyeceeceyl.github.io/venteba13enligne/sitemap.xml
