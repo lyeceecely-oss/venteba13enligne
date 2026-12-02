@@ -215,8 +215,8 @@ $("wa").onclick=function(){
   var url="https://wa.me/213560148489?text="+encodeURIComponent(body);
   $("wl").href=url;
   var bt=$("wa");bt.disabled=true;bt.textContent="Envoi en cours…";
-  var fd={name:nom,phone:ph,commande:L,total:eur(t),_subject:"Nouvelle commande de "+nom,_template:"table",_captcha:"false"};
-  fetch("https://formsubmit.co/ajax/Lyeceecely@gmail.com",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(fd)})
+  var fd={access_key:"0866f63a-28e5-40bc-a41a-7fc262114ddd",subject:"Nouvelle commande de "+nom,from_name:"Aménage Déco",name:nom,phone:ph,commande:L,total:eur(t)};
+  fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(fd)})
   .then(function(r){if(!r.ok)throw new Error("http");return r.json()})
   .then(function(j){if(j&&(j.success===false||j.success==="false"))throw new Error("fs");cart={};render();$("nom").value="";$("tel").value="";$("wl").hidden=true;drawer(false);$("ok").classList.add("open")})
   .catch(function(){$("wl").hidden=false;toast("L’envoi a échoué. Utilisez le lien WhatsApp sous le bouton.")})
